@@ -1,5 +1,7 @@
 # World Cup 98 — Native Linux Preservation Project
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/X4J02COYWB)
+
 A native Linux reimplementation of **EA Sports World Cup 98** (1998 PC
 release) that runs on your own copy of the original game files, with no Wine,
 Proton or Windows runtime.
